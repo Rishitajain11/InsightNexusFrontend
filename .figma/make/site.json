@@ -1,0 +1,10 @@
+{
+  "description": "Transforms raw business data into actionable AI-driven insights with interactive dashboards, predictive analytics, and automated reporting for smarter decisions.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
